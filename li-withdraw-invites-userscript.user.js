@@ -8,9 +8,9 @@
 // @match        https://www.linkedin.com/mynetwork/*
 // @icon         https://www.linkedin.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/li-withdraw-invites-userscript
-// @supportURL   https://github.com/chirag127/li-withdraw-invites-userscript/issues
-// @downloadURL  https://github.com/chirag127/li-withdraw-invites-userscript/raw/main/li-withdraw-invites-userscript.user.js
-// @updateURL    https://github.com/chirag127/li-withdraw-invites-userscript/raw/main/li-withdraw-invites-userscript.user.js
+// @supportURL  https://github.com/chirag127/li-withdraw-invites-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/li-withdraw-invites-userscript/main/li-withdraw-invites.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/li-withdraw-invites-userscript/main/li-withdraw-invites.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle
