@@ -15,14 +15,6 @@ node --check li-withdraw-invites.user.js
 
 Healthy output: nothing printed, exit code 0.
 
-## Copy check (verified 2026-12-07)
-
-```
-cmp li-withdraw-invites.user.js li-withdraw-invites-userscript.user.js
-```
-
-Healthy output: nothing printed, exit code 0.
-
 ## In-page controls
 
 - Chip or Alt+W: toggle panel.

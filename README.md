@@ -44,7 +44,6 @@ None. Selectors and delays are constants inside the script.
 
 ## Project layout
 
-- `li-withdraw-invites.user.js`: the userscript (product).
-- `li-withdraw-invites-userscript.user.js`: byte-identical copy.
+- `li-withdraw-invites.user.js`: the userscript (product, install and update URL).
 - `okf/`: knowledge bundle (architecture, commands, decisions).
 - `AGENTS.md`: agent rules.

@@ -4,7 +4,7 @@ Single-file userscript. `li-withdraw-invites.user.js` at repo root IS the produc
 
 ## Method
 
-Row scan for Withdraw buttons, click, accept the modal, verify the row left the DOM.
+Row scan for Withdraw buttons, click, accept the modal. The code does not yet check that the row left the DOM (see `okf/architecture.md`).
 
 ## Rules
 
